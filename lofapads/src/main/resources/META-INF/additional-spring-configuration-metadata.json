@@ -1,0 +1,14 @@
+{
+  "properties": [
+    {
+      "name": "jwt.secret",
+      "type": "java.lang.String",
+      "description": "Clé secrète pour la signature des tokens JWT (HMAC-SHA256)."
+    },
+    {
+      "name": "jwt.expiration",
+      "type": "java.lang.Long",
+      "description": "Durée de validité du token JWT en millisecondes (ex: 86400000 = 24h)."
+    }
+  ]
+}
